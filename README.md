@@ -1,5 +1,5 @@
 # AP CSA — Assignment 07: Iteration
-**while loops, for loops, accumulators and String traversal. Sessions 29-32 (more exercises are added as the unit continues).**
+**while loops, for loops, accumulators, String traversal, nested loops and run time. Sessions 29-37.**
 
 Yeshivah of Flatbush · AP Computer Science A · 2026-27
 
@@ -13,6 +13,8 @@ Yeshivah of Flatbush · AP Computer Science A · 2026-27
 4. Submit the URL of **your fork** (it must have your username in it) in Google Classroom.
 5. Stop your Codespace when you are done.
 
+**Forked this repo before the S33 files were added?** On your fork, click **Sync fork > Update branch**. In a codespace that was already open, run `git pull` in the terminal.
+
 ## Exercises
 
 | Session | File | Type | Name |
@@ -25,6 +27,16 @@ Yeshivah of Flatbush · AP Computer Science A · 2026-27
 | S31 | `src/AccumulatorLab.java` | Homework | AccumulatorLab |
 | S32 | `src/Palindrome.java` | Classwork | Palindrome + Vowel Count |
 | S32 | `src/TextTools.java` | Homework | TextTools |
+| S33 | `src/PatternPrinter.java` | Classwork | Pattern Printer |
+| S33 | `src/GridGallery.java` | Homework | GridGallery |
+| S34 | `src/TraceLab.java` | Classwork | Trace Lab |
+| S34 | `exercises/TraceTables.md` | Homework | TraceTables |
+| S35 | `src/RunTimeLab.java` | Classwork | Run-Time Lab |
+| S35 | `src/CompareWays.java` | Homework | CompareWays |
+| S36 | `src/PrimeFinder.java` | Classwork | Prime Finder |
+| S36 | `src/NumberDetectives.java` | Homework | NumberDetectives |
+| S37 | `exercises/TraceMarathon.md` | Classwork | Hand-Tracing Marathon |
+| S37 | `exercises/MarathonCorrections.md` | Homework | MarathonCorrections |
 
 ## Traps to watch for
 
@@ -32,5 +44,6 @@ Yeshivah of Flatbush · AP Computer Science A · 2026-27
 - **< versus <=** changes how many times the body runs.
 - **Accumulators:** declare BEFORE the loop, update INSIDE, use AFTER. Sums start at 0; products start at 1.
 - **Last valid index of a String is length() - 1.**
+- **Nested loops:** the inner loop starts over on every pass of the outer loop.
 
 Slides for every session are in the [apcsa-slides](https://github.com/afarhadi99/apcsa-slides) repo.
